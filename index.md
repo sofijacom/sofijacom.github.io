@@ -117,11 +117,11 @@ actions:
   <li><a href="https://github.com/sofijacom/KLV-Airedale-XLibre-CE" title="">KLV-Airedale-XLibre-CE</a></li>
 </ul>
 
-<h5>KLV-Luvarek-Xlibre-CE ( x86_54 ).</h5>
+<h5>KLV-Luvarek-Xlibre-CE ( x86_64 ).</h5>
 <figure style="width: 300px; margin-right: 40px;" class="align-left">
   <div class="animate">	  
-    <img class="first" src="/assets/img/KLV-Luvarek-Xlibre-CE.jpg" alt="klv" />   
-    <img class="second" src="/assets/img/KLV-Luvarek-Xlibre.jpg" alt="klv" />    
+    <img class="first" src="/assets/img/KLV-Luvarek-Xlibre.jpg" alt="klv" />   
+    <img class="second" src="/assets/img/KLV-Luvarek-Xlibre-CE.jpg" alt="klv" />    
   </div>
 </figure>	
 <br><br><br><br><br><br>
