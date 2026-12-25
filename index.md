@@ -117,6 +117,17 @@ actions:
   <li><a href="https://github.com/sofijacom/KLV-Airedale-XLibre-CE" title="">KLV-Airedale-XLibre-CE</a></li>
 </ul>
 
+<h5>KLV-Luvarek-Xlibre-CE ( x86_54 ).</h5>
+<figure style="width: 300px; margin-right: 40px;" class="align-left">
+  <div class="animate">	  
+    <img class="first" src="/assets/img/KLV-Luvarek-Xlibre-CE.jpg" alt="klv" />   
+    <img class="second" src="/assets/img/KLV-Luvarek-Xlibre.jpg" alt="klv" />    
+  </div>
+</figure>	
+<br><br><br><br><br><br>
+<ul class="links">
+  <li><a href="https://github.com/sofijacom/KLV-Luvarek-Xlibre/releases" title="">KLV-Luvarek-Xlibre-CE</a></li> 
+</ul><br>
   
 <p align="center"> 
   <img src="https://github.com/user-attachments/assets/6c640e94-03b1-4425-8345-e8bde37252a5" alt="" />  
