@@ -62,5 +62,5 @@ last_modified_at: 2025-02-21T14:25:52-03:00
 ##### KLV-Airedale-XLibre-CE
 - URL: <https://github.com/sofijacom/KLV-Airedale-XLibre-CE/releases/tag/KLV-Airedale-XLibre-CE-1.1>
 
-##### KLV-Luvarek-Xlibre
+##### KLV-Luvarek-Xlibre-CE
 - URL: <https://github.com/sofijacom/KLV-Luvarek-Xlibre/releases>
